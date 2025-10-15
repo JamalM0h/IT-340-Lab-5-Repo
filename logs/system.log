@@ -1,0 +1,243 @@
+Jamal
+ 13:12:01 up  2:01,  2 users,  load average: 1.09, 0.94, 0.66
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2781888      141052       91560      886996      703524
+Swap:        3614716      191696     3423020
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+Jamal
+ 13:13:01 up  2:02,  2 users,  load average: 0.43, 0.78, 0.62
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2781420      140788       91336      887512      703992
+Swap:        3614716      191696     3423020
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:14:01 up  2:03,  2 users,  load average: 0.16, 0.64, 0.58
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2781500      140552       91312      887644      703912
+Swap:        3614716      191696     3423020
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:15:01 up  2:04,  2 users,  load average: 0.32, 0.59, 0.57
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2785184      136784       91312      887728      700228
+Swap:        3614716      191696     3423020
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+Jamal
+Mohomad
+ 13:16:01 up  2:05,  2 users,  load average: 0.18, 0.50, 0.53
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2784424      136736       91312      888536      700988
+Swap:        3614716      191696     3423020
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:17:01 up  2:06,  2 users,  load average: 1.08, 0.66, 0.59
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2805404      144024       95084      864032      680008
+Swap:        3614716      260760     3353956
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:18:01 up  2:07,  2 users,  load average: 1.20, 0.76, 0.62
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2829908      184776       94876      798600      655504
+Swap:        3614716      543152     3071564
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:19:01 up  2:08,  2 users,  load average: 2.24, 1.17, 0.78
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2812704      198440       93084      800364      672708
+Swap:        3614716      528228     3086488
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+hello world
+ 13:20:01 up  2:09,  2 users,  load average: 0.82, 0.96, 0.72
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2756588      253088       93024      801772      728824
+Swap:        3614716      528220     3086496
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:21:01 up  2:10,  2 users,  load average: 0.36, 0.80, 0.68
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2744908      262456       92972      804032      740504
+Swap:        3614716      528220     3086496
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:22:01 up  2:11,  2 users,  load average: 0.13, 0.65, 0.64
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2744724      262308       92964      804368      740688
+Swap:        3614716      528220     3086496
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:23:01 up  2:12,  2 users,  load average: 0.27, 0.59, 0.62
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2747796      258116       93764      806276      737616
+Swap:        3614716      528204     3086512
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:24:01 up  2:13,  2 users,  load average: 0.20, 0.51, 0.59
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2565148      413248       81212      821220      920264
+Swap:        3614716      528160     3086556
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:25:01 up  2:14,  2 users,  load average: 1.04, 0.81, 0.69
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2587444      250208       80588      961428      897968
+Swap:        3614716      528068     3086648
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:26:01 up  2:15,  2 users,  load average: 0.56, 0.72, 0.67
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2584452      253080       83152      964072      900960
+Swap:        3614716      528068     3086648
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:27:01 up  2:16,  2 users,  load average: 0.56, 0.67, 0.65
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2583976      253472       82960      963952      901436
+Swap:        3614716      528068     3086648
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
+ 13:28:02 up  2:17,  2 users,  load average: 0.43, 0.59, 0.62
+               total        used        free      shared  buff/cache   available
+Mem:         3485412     2545800      290660       80960      962952      939612
+Swap:        3614716      528056     3086660
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           341M  1.7M  339M   1% /run
+/dev/sda2        20G  9.7G  8.9G  53% /
+tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G   56K  1.7G   1% /tmp
+tmpfs           341M  4.1M  337M   2% /run/user/1000
+------------------------
